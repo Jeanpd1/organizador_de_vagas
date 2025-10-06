@@ -1,0 +1,17 @@
+Ambientes Virtuais
+.venv/
+venv/
+ENV/
+
+Arquivos de Cache do Python
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+Arquivos de Dados do Usuário (NÃO ENVIAR PARA O GITHUB)
+dados_vagas.xlsx
+
+Arquivos de Configuração do Editor/IDE
+.vscode/
+.idea/
